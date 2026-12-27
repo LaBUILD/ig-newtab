@@ -1,0 +1,21 @@
+.igx-toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
+  background: #262626; color: #fff; padding: 10px 16px; border-radius: 8px;
+  font: 14px system-ui, sans-serif; z-index: 2147483647; pointer-events: none;
+}
+.igx-bar {
+  position: fixed; z-index: 2147483000; height: 14px; cursor: pointer;
+  display: none; touch-action: none;
+}
+.igx-bar .igx-track {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 4px;
+  background: rgba(255,255,255,.3); transition: height .1s;
+}
+.igx-bar:hover .igx-track, .igx-bar.igx-drag .igx-track { height: 8px; }
+.igx-bar .igx-fill { height: 100%; width: 0; background: #fff; }
+.igx-bar .igx-time {
+  position: absolute; right: 6px; bottom: 12px; color: #fff; font: 12px system-ui, sans-serif;
+  text-shadow: 0 0 3px #000; opacity: 0; transition: opacity .1s; pointer-events: none;
+}
+.igx-bar:hover .igx-time, .igx-bar.igx-drag .igx-time { opacity: 1; }
+.igx-bar .igx-fill { transition: width .14s linear; }
